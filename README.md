@@ -15,7 +15,7 @@ I build expressive websites and practical web applications, from the first desig
 
 My wider work includes a memorial booklet studio’s marketing site and intake-to-proof application, nonprofit websites, event and floral businesses, and voice-first assistants and AI automation. Client application source stays private.
 
-## Portfolio — 19 projects
+## Portfolio — 21 projects
 
 The source collection now includes **14 project repositories**. New source imports are private; links below lead to the existing public repositories. The remaining entries are shared workflow work, portfolio documentation or description-stage concepts.
 
@@ -47,6 +47,13 @@ The source collection now includes **14 project repositories**. New source impor
 | **PropIQ** | Property lead scoring and reply-drafting demo. Portfolio documentation. | Portfolio documentation |
 | **Nexus OS** | Shared-memory terminal for multiple agents. Description-stage portfolio entry. | Description only |
 | **JARVIS** | Windows-oriented, five-role agent pipeline. Description-stage portfolio entry. | Description only |
+
+### University projects
+
+| Project | Focus | Source |
+| --- | --- | --- |
+| **CivicShield** | University prototype for reporting and reviewing local issues on an interactive map of Hyderabad. | University project |
+| **CPU-C** | University team project comparing four CPU scheduling algorithms through an interactive trace and performance metrics. | University project |
 
 ## How I work
 
